@@ -1,0 +1,17 @@
+# IDEA 开发工具
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Maven 编译输出
+target/
+*.jar
+*.war
+
+# 日志文件
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
