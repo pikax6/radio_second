@@ -17,7 +17,7 @@ public class TestLoadData {
     @Transactional
     public void TestLoadDatas() {
         //18版 对应 1L 23版 对应 2L
-       /* excelUtil.CSVRegFootNoteLoad("18年划分注脚.csv", 1L);
+/*        excelUtil.CSVRegFootNoteLoad("18年划分注脚.csv", 1L);
         excelUtil.CSVRegFootNoteLoad("23年划分注脚.csv", 2L);
         excelUtil.CSVRegAllocLoad("2018无线电频率划分_全地区.csv", 1L);
         excelUtil.CSVRegAllocLoad("2023无线电频率划分_全地区.csv", 2L);*/
