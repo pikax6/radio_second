@@ -45,6 +45,13 @@
             <version>3.5.7</version>
         </dependency>
 
+        <!--        单元测试-->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+
         <!-- MySQL依赖 -->
         <dependency>
             <groupId>com.mysql</groupId>

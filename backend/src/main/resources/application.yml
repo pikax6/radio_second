@@ -1,14 +1,42 @@
 spring:
+  #mysql数据库配置
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://localhost/radio_freq
+    url: jdbc:mysql://localhost/my_project_db
     username: root
     password: 1234
+  #redis配置
   data:
     redis:
       port: 6379
       username: root
       password: 1234
       database: 0
+  #配置文件上传大小
+  servlet:
+    multipart:
+      max-request-size: 3000MB
+      max-file-size: 500MB
+#mysbatis-plus 软删除配置
+mybatis-plus:
+  global-config:
+    db-config:
+      logic-delete-field: is_deleted # 数据库中的软删除字段
+      logic-delete-value: 1 # 已删除的标志
+      logic-not-delete-value: 0 # 未删除的标志
+#swagger相关配置
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    tags-sorter: alpha
+    operations-sorter: alpha
+  api-docs:
+    path: /v3/api-docs
+  group-configs:
+    - group: '无线电项目'
+      paths-to-match: '/**'
+      packages-to-scan: com.radiofreq.controller
+
+#服务端口
 server:
   port: 8080

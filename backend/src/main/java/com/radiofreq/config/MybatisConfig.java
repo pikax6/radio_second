@@ -7,8 +7,8 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 /*
-* mybatis-Plus分页插件
-* */
+ * mybatis-Plus分页插件
+ * */
 @Configuration
 public class MybatisConfig {
 
